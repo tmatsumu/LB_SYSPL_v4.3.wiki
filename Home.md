@@ -1,6 +1,9 @@
 # Welcome to the LB_SYSPL_v4.3 wiki!
 
-This page describes how-to-use B_SYSPL_vN.N.
+This page describes how-to-use B_SYSPL_v4.3.
+
+### What's new?
+* gain calibration option is now implemented.
 
 ### Assumptions
 * We assume you will be using this set of codes in kekcc. Currently LB_SYSPL_v4.2 runs kekcc and running at the different platform is in progress. 
