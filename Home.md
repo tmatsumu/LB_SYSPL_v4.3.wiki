@@ -6,7 +6,7 @@ This page describes how-to-use B_SYSPL_v4.3.
 * gain calibration option is now implemented.
 
 ### Assumptions
-* We assume you will be using this set of codes in kekcc. Currently LB_SYSPL_v4.2 runs kekcc and running at the different platform is in progress. 
+* We assume you will be using this set of codes in kekcc. Currently LB_SYSPL_v4.3 runs kekcc and running at the different platform is in progress. 
 * Accessible to the standard python tools, including python, numpy, pylab, scipy, healpy. 
 * For more details, check [http://wiki.kek.jp/display/litebird/LB-SYSPL+README](http://wiki.kek.jp/display/litebird/LB-SYSPL+README) or github wiki at [https://github.com/tmatsumu/LB_SYSPL_v4.3/wiki](https://github.com/tmatsumu/LB_SYSPL_v4.3/wiki)
 
@@ -24,9 +24,9 @@ LB_SYSPL_v4.3 contains the two major codes
 * Simulator: tod based simulation/mapmaking/anafast (corresponding the step 2-6)
 
 ### Download
-download LB_SYSPL_v4.2 from github as 
+download LB_SYSPL_v4.3 from github as 
 
-`> git clone https://github.com/tmatsumu/LB_SYSPL_v4.2.git`
+`> git clone https://github.com/tmatsumu/LB_SYSPL_v4.3.git`
 
 ### Install
 
@@ -53,7 +53,7 @@ The above PATH allows you to access
 * Healpix3.31
 
 ### Initial setup
-`> cd LB_SYSPL_v4.2`
+`> cd LB_SYSPL_v4.3`
 
 Check the README.md and also do
 
